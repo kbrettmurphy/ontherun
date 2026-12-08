@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ontherunlandscapemanagement.com/sitemap.xml

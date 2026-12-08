@@ -1,0 +1,6 @@
+# Original phone screenshots: the source for assets/img, not served by the site
+/img/
+# Build output (Cloudflare builds it from source)
+/dist/
+/dist.zip
+.DS_Store
