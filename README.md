@@ -11,6 +11,10 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server 8000   # then visit http://localhost:8000
 ```
 
+## Deploying
+Pushing to `main` on GitHub deploys automatically through Cloudflare.
+Cloudflare runs `sh build.sh`, which copies the served files into `dist/`.
+
 ## Layout
 ```
 index.html            page markup (all sections)
