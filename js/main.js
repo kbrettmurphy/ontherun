@@ -8,6 +8,7 @@
    e.g. { src: "assets/img/christmas/house-1.jpg", alt: "Roofline lights" }
    --------------------------------------------------------- */
 const XMAS_PHOTOS = [
+  { src: "assets/img/christmas/christmas-01.jpg", alt: "Home lit up for Christmas with white roofline lights, green window arches and red bushes" },
 ];
 
 (() => {
@@ -163,6 +164,8 @@ const XMAS_PHOTOS = [
     XMAS_PHOTOS.forEach((p, i) => {
       const img = document.createElement("img");
       img.src = p.src; img.alt = p.alt; img.loading = "lazy";
+      img.setAttribute("role", "button"); img.tabIndex = 0;
+      img.addEventListener("keydown", e => { if (e.key === "Enter") openLb(list, i); });
       img.addEventListener("click", () => openLb(list, i));
       xg.appendChild(img);
     });
