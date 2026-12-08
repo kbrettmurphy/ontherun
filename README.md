@@ -39,6 +39,6 @@ img/                  original screenshots (untouched; not used by the site)
 
 ## Before going live
 - The domain is already set in `index.html` (canonical URL and link-preview tags), `robots.txt` and `sitemap.xml`. After it's live, test a link preview by texting yourself the URL.
-- Facebook / Instagram links in the footer are `#` placeholders. Add the real URLs.
+- Instagram link is commented out in the footer of `index.html` until we have the URL. Facebook is set.
 - The logo is a vector recreation of the business card. Swap in the original logo file if Matt has one.
 - Confirm the service area (Forney, Rockwall, Terrell, Dallas comes from the photo locations).
